@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For My Baby 💗</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating Hearts -->
+    <div id="hearts"></div>
+
+    <!-- ================= INTRO PAGE ================= -->
+
+    <section id="intro" class="page">
+
+        <div class="glass intro-card">
+
+            <h1>Hi, Baby 💗</h1>
+
+            <p class="subtitle">
+                I made a little surprise just for you...
+            </p>
+
+            <p class="question">
+                Would you like to open my letter?
+            </p>
+
+            <div class="buttons">
+
+                <button id="yes">
+                    💖 Yes, Baby
+                </button>
+
+                <button id="no">
+                    🥺 Maybe Later
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= LETTER PAGE ================= -->
+
+    <section id="letterPage" class="page hidden">
+
+        <div class="glass letter-card">
+
+            <h1 class="letter-title">
+                To My Baby 💗
+            </h1>
+
+            <div id="typing"></div>
+
+            <div class="signature">
+
+                Love,<br>
+
+                <span>Your Snoopy, Russ 🐶💗</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MUSIC ================= -->
+
+    <audio id="bgMusic" preload="auto" loop>
+        <source src="assets/music.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
